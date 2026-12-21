@@ -1,16 +1,26 @@
-"""Turns rows.json from cve_pipeline.py into a static HTML brief (GitHub Pages) and an issue body for P1/P2."""
+"""Turns rows.json from cve_pipeline.py into a static English HTML brief (GitHub Pages) and an issue body for P1/P2."""
 import argparse
 import glob
 import html
 import json
 import os
+import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
 VLN = ZoneInfo("Europe/Vilnius")
 VENDORS = ["Microsoft", "Fortinet", "Cisco", "Trellix", "VMware", "Check Point"]
 VENDOR_NOTE = {"VMware": "vCenter · ESXi · Workstation · Fusion · VCF"}
-PRIO = {1: ("P1 Skubu", "crit"), 2: ("P2 Aukštas", "high"), 3: ("P3 Vidutinis", "med"), 4: ("P4 Žemas", "low")}
+PRIO = {1: ("P1 Urgent", "crit"), 2: ("P2 High", "high"), 3: ("P3 Medium", "med"), 4: ("P4 Low", "low")}
+
+# cve_pipeline.py writes Lithuanian values; map them to English for display.
+EXPLOIT = {"Aktyviai išnaudojamas": "Actively exploited", "Yra veikiantis išnaudojimo kodas": "Functional exploit available",
+           "Yra koncepcijos įrodymas (PoC)": "Proof of concept (PoC) available", "Išnaudojimo nepastebėta": "No exploitation observed",
+           "Nežinoma": "Unknown"}
+ATTACK = {"Tinklu": "Network", "Gretimu tinklu": "Adjacent network", "Vietinė prieiga": "Local", "Fizinė prieiga": "Physical"}
+PRIV = {"Nereikia": "None", "Žemos teisės": "Low", "Aukštos teisės": "High"}
+UI = {"Nereikia": "None", "Reikia": "Required"}
+TAGS = {"Debesų paslauga": "Cloud service"}
 
 CSS = """
 :root{--bg:#f6f6f4;--card:#fff;--text:#1a1a1a;--muted:#5f5f5f;--border:rgba(0,0,0,.11);--neutral:#ecece9;--link:#1d5fbf;
@@ -22,7 +32,7 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-a
 main{max-width:980px;margin:0 auto;padding:24px 16px 48px}
 a{color:var(--link)}
 h1{font-size:24px;font-weight:600;margin:0}
-h2{font-size:14px;font-weight:600;color:var(--muted);margin:28px 0 10px;text-transform:none}
+h2{font-size:14px;font-weight:600;color:var(--muted);margin:28px 0 10px}
 .sub{color:var(--muted);font-size:13px;margin:4px 0 16px}
 .banner{display:flex;gap:12px;align-items:center;border-radius:12px;padding:14px 16px}
 .banner .ico{font-size:22px;line-height:1}
@@ -52,8 +62,6 @@ h2{font-size:14px;font-weight:600;color:var(--muted);margin:28px 0 10px;text-tra
 .card .meta{font-size:13px;color:var(--muted)}
 .badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
 .tag{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--neutral);color:var(--text)}
-details{margin-top:8px;font-size:13px;color:var(--muted)}
-summary{cursor:pointer}
 .tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--border);border-radius:12px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top}
@@ -86,35 +94,72 @@ def cvss_txt(v):
     return "—" if v in (None, "") else f"{float(v):.1f}"
 
 
+def plural(n, word):
+    return f"{n} {word}{'' if n == 1 else 's'}"
+
+
+def tags_en(r):
+    return [TAGS.get(t, t) for t in filter(None, (r.get("Žymos") or "").split("; "))]
+
+
+def description(r):
+    d = (r.get("Aprašymas (EN)") or "").strip()
+    if not d:
+        return "No description in the CVE record yet – see the link."
+    return d + ("…" if len(d) >= 700 else "")
+
+
+def short_description(r, limit=220):
+    d = (r.get("Aprašymas (EN)") or "").strip()
+    first = re.split(r"(?<=[.!?])\s", d, maxsplit=1)[0]
+    if len(first) > limit:
+        first = first[:limit].rsplit(" ", 1)[0] + "…"
+    return first or "No description yet."
+
+
+def what_to_do(r):
+    if r["Tiekėjas"] != "Microsoft":
+        return "Update according to the vendor's security advisory."
+    if "Debesų paslauga" in (r.get("Žymos") or ""):
+        return "Cloud service – Microsoft usually deploys the fix; check MSRC whether any action is needed on your side."
+    try:
+        d = datetime.strptime(r.get("Paskelbta") or "", "%Y-%m-%d")
+        if d.weekday() == 1 and 8 <= d.day <= 14:
+            return f"Install the {d:%B %Y} Microsoft security updates (Patch Tuesday)."
+    except ValueError:
+        pass
+    return "Install the Microsoft security update (see MSRC)."
+
+
 def banner(counts, total):
     if counts[1]:
-        return "crit", "!", f"Skubu: {counts[1]} aktyviai išnaudojam{'as' if counts[1] == 1 else 'i'} pažeidžiamum{'as' if counts[1] == 1 else 'ai'}", "Įdiekite pataisas pirmiausia šiems įrašams"
+        return "crit", "!", f"Urgent: {plural(counts[1], 'actively exploited vulnerability').replace('vulnerabilitys', 'vulnerabilities')}", "Patch these first"
     if counts[2]:
-        return "high", "!", f"Aukštas prioritetas: {counts[2]} pažeidžiamum{'as' if counts[2] == 1 else 'ai'}", "Suplanuokite atnaujinimus artimiausiomis dienomis"
+        return "high", "!", f"High priority: {plural(counts[2], 'vulnerability').replace('vulnerabilitys', 'vulnerabilities')}", "Plan updates within the next few days"
     if total:
-        return "ok", "✓", "Skubių veiksmų nereikia", f"{total} nauji vidutinio ar žemo prioriteto įrašai – žr. sąrašą žemiau"
-    return "ok", "✓", "Skubių veiksmų nereikia", "Per laikotarpį stebimiems gamintojams naujų CVE nėra"
+        return "ok", "✓", "No urgent action needed", f"{plural(total, 'new medium or low priority entry').replace('entrys', 'entries')} – see the list below"
+    return "ok", "✓", "No urgent action needed", "No new CVEs for the watched vendors in this period"
 
 
 def card(r):
     label, cls = PRIO[r["_prio_n"]]
-    tags = "".join(f'<span class="tag">{e(t)}</span>' for t in filter(None, (r.get("Žymos") or "").split("; ")))
+    tags = "".join(f'<span class="tag">{e(t)}</span>' for t in tags_en(r))
     kev = ""
     if r.get("CISA KEV įtraukta"):
-        kev = f" · CISA KEV nuo {e(r['CISA KEV įtraukta'])}, terminas {e(r.get('KEV terminas'))}"
+        kev = f" · In CISA KEV since {e(r['CISA KEV įtraukta'])}, due {e(r.get('KEV terminas'))}"
         if r.get("Ransomware (KEV)") == "Taip":
-            kev += " · naudojamas išpirkos reikalaujančiose atakose"
+            kev += " · Used in ransomware campaigns"
     attack = " · ".join(x for x in (
-        f"Ataka: {r['Ataka']}" if r.get("Ataka") else "",
-        f"Prisijungimas: {r['Prisijungimas']}" if r.get("Prisijungimas") else "",
-        f"Vartotojo veiksmas: {r['Vartotojo veiksmas']}" if r.get("Vartotojo veiksmas") else "") if x)
+        f"Attack vector: {ATTACK.get(r['Ataka'], r['Ataka'])}" if r.get("Ataka") else "",
+        f"Privileges: {PRIV.get(r['Prisijungimas'], r['Prisijungimas'])}" if r.get("Prisijungimas") else "",
+        f"User interaction: {UI.get(r['Vartotojo veiksmas'], r['Vartotojo veiksmas'])}" if r.get("Vartotojo veiksmas") else "") if x)
+    exploit = EXPLOIT.get(r.get("Išnaudojimas"), r.get("Išnaudojimas") or "Unknown")
     return f"""<article class="card">
 <div class="head"><span class="badge {cls}">{e(label)}</span><a class="cve" href="{e(r['Nuoroda'])}">{e(r['CVE'])}</a>{tags}<span class="cvss">CVSS {cvss_txt(r.get('CVSS'))}</span></div>
 <p class="prod">{e(r['Tiekėjas'])} · {e(r['Produktas / komponentas'])}</p>
-<p>{e(r['Santrauka (LT)'])}</p>
-<p><b>Ką daryti:</b> {e(r['Ką daryti'])}</p>
-<p class="meta">Išnaudojimas: {e(r['Išnaudojimas'])}{kev}{(' · ' + e(attack)) if attack else ''}</p>
-<details><summary>Originalus aprašymas (EN)</summary><p>{e(r['Aprašymas (EN)'])}</p></details>
+<p>{e(description(r))}</p>
+<p><b>What to do:</b> {e(what_to_do(r))}</p>
+<p class="meta">Exploitation: {e(exploit)}{kev}{(' · ' + e(attack)) if attack else ''}</p>
 </article>"""
 
 
@@ -131,10 +176,9 @@ def page(rows, meta, since, until, archive_prefix, archive_names, home_link):
     for v in VENDORS:
         vr = [r for r in rows if r["Tiekėjas"] == v]
         if vr:
-            parts = [f"{PRIO[p][0].split()[0]}: {n}" for p in PRIO if (n := sum(1 for r in vr if r['_prio_n'] == p))]
-            line = " · ".join(parts)
+            line = " · ".join(f"{PRIO[p][0].split()[0]}: {n}" for p in PRIO if (n := sum(1 for r in vr if r['_prio_n'] == p)))
         else:
-            line = "Naujų nėra"
+            line = "No new entries"
         if v == "Microsoft":
             hv = sum(1 for r in vr if "Hyper-V" in (r.get("Žymos") or ""))
             ex = sum(1 for r in vr if "Exchange" in (r.get("Žymos") or ""))
@@ -145,44 +189,44 @@ def page(rows, meta, since, until, archive_prefix, archive_names, home_link):
 
     urgent = [r for r in rows if r["_prio_n"] <= 2]
     rest = [r for r in rows if r["_prio_n"] > 2]
-    urgent_html = "".join(card(r) for r in urgent) or '<p class="empty">P1 ir P2 įrašų nėra.</p>'
+    urgent_html = "".join(card(r) for r in urgent) or '<p class="empty">No P1 or P2 entries.</p>'
     if rest:
         trs = "".join(
             f"<tr><td><span class=\"badge {PRIO[r['_prio_n']][1]}\">{e(PRIO[r['_prio_n']][0])}</span></td>"
             f"<td class=\"num\"><a href=\"{e(r['Nuoroda'])}\">{e(r['CVE'])}</a></td><td>{e(r['Tiekėjas'])}</td>"
             f"<td>{e(r['Produktas / komponentas'])}</td><td class=\"num\">{cvss_txt(r.get('CVSS'))}</td>"
-            f"<td>{e(r['Santrauka (LT)'])}</td></tr>" for r in rest)
-        rest_html = ('<input id="q" type="search" placeholder="Filtruoti: CVE, gamintojas, produktas…" aria-label="Filtruoti sąrašą">'
-                     '<div class="tablewrap"><table id="rest"><thead><tr><th>Prioritetas</th><th>CVE</th><th>Gamintojas</th>'
-                     f'<th>Produktas</th><th>CVSS</th><th>Santrauka</th></tr></thead><tbody>{trs}</tbody></table></div>')
+            f"<td>{e(short_description(r))}</td></tr>" for r in rest)
+        rest_html = ('<input id="q" type="search" placeholder="Filter: CVE, vendor, product…" aria-label="Filter the list">'
+                     '<div class="tablewrap"><table id="rest"><thead><tr><th>Priority</th><th>CVE</th><th>Vendor</th>'
+                     f'<th>Product</th><th>CVSS</th><th>Description</th></tr></thead><tbody>{trs}</tbody></table></div>')
     else:
-        rest_html = '<p class="empty">P3 ir P4 įrašų nėra.</p>'
+        rest_html = '<p class="empty">No P3 or P4 entries.</p>'
 
-    warn = f" · {meta['failed']} įrašų nepavyko atsisiųsti" if meta.get("failed") else ""
+    warn = f" · {meta['failed']} records could not be downloaded" if meta.get("failed") else ""
     latest = to_local(meta["cve_list_latest"]).strftime("%m-%d %H:%M") if meta.get("cve_list_latest") else "—"
-    arch = "".join(f'<li><a href="{archive_prefix}{e(n)}.html">{e(n.replace("_", " ")[:13] + ":" + n[-2:])}</a></li>' for n in archive_names[:30])
-    home = f'<p class="sub"><a href="{home_link}">← Naujausia suvestinė</a></p>' if home_link else ""
+    arch = "".join(f'<li><a href="{archive_prefix}{e(n)}.html">{e(n[:10] + " " + n[11:13] + ":" + n[13:15])}</a></li>' for n in archive_names[:30])
+    home = f'<p class="sub"><a href="{home_link}">← Latest brief</a></p>' if home_link else ""
 
     return f"""<!doctype html>
-<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CVE suvestinė – {date}</title><style>{CSS}</style></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CVE brief – {date}</title><style>{CSS}</style></head>
 <body><main>
-{home}<h1>CVE suvestinė – {date}</h1>
-<p class="sub">Laikotarpis: {since:%m-%d %H:%M} – {until:%m-%d %H:%M} (Vilniaus laiku)</p>
+{home}<h1>CVE brief – {date}</h1>
+<p class="sub">Period: {since:%m-%d %H:%M} – {until:%m-%d %H:%M} (Vilnius time)</p>
 <div class="banner {cls}" role="status"><span class="ico" aria-hidden="true">{ico}</span><div><b>{e(title)}</b><span>{e(sub)}</span></div></div>
 <div class="kpis">
-<div class="kpi"><span>Patikrinta naujų CVE</span><strong>{meta.get('checked', 0)}</strong></div>
-<div class="kpi"><span>Stebimų gamintojų</span><strong>{len(rows)}</strong></div>
-<div class="kpi"><span>Nauji CISA KEV</span><strong>{len(kev_new)}</strong></div>
+<div class="kpi"><span>New CVEs checked</span><strong>{meta.get('checked', 0)}</strong></div>
+<div class="kpi"><span>Watched vendors</span><strong>{len(rows)}</strong></div>
+<div class="kpi"><span>New in CISA KEV</span><strong>{len(kev_new)}</strong></div>
 </div>
-<h2>Pagal prioritetą</h2><div class="grid prio">{pills}</div>
-<h2>Stebimi gamintojai</h2><div class="grid vendors">{''.join(vcards)}</div>
-<h2>Skubu ir aukštas prioritetas (P1, P2)</h2>{urgent_html}
-<h2>Vidutinis ir žemas prioritetas (P3, P4)</h2>{rest_html}
+<h2>By priority</h2><div class="grid prio">{pills}</div>
+<h2>Watched vendors</h2><div class="grid vendors">{''.join(vcards)}</div>
+<h2>Urgent and high priority (P1, P2)</h2>{urgent_html}
+<h2>Medium and low priority (P3, P4)</h2>{rest_html}
 <footer>
-<p>Šaltiniai: CVE List V5 (atnaujinta {latest}) · CISA KEV katalogas v{e(meta.get('kev_catalog', '—'))}{warn}</p>
-<p>Prioritetai: P1 – CISA KEV arba aktyviai išnaudojamas; P2 – CVSS ≥ 9 arba PoC ir CVSS ≥ 7; P3 – CVSS ≥ 7 arba PoC; P4 – kiti.</p>
-{('<p>Ankstesnės suvestinės:</p><ul>' + arch + '</ul>') if arch else ''}
+<p>Sources: CVE List V5 (updated {latest}) · CISA KEV catalog v{e(meta.get('kev_catalog', '—'))}{warn}</p>
+<p>Priorities: P1 – in CISA KEV or actively exploited; P2 – CVSS ≥ 9, or PoC and CVSS ≥ 7; P3 – CVSS ≥ 7 or PoC; P4 – everything else.</p>
+{('<p>Previous briefs:</p><ul>' + arch + '</ul>') if arch else ''}
 </footer>
 </main><script>{SCRIPT}</script></body></html>"""
 
@@ -191,17 +235,17 @@ def issue_md(rows, meta, date, since, pages_url):
     urgent = [r for r in rows if r["_prio_n"] <= 2]
     counts = {p: sum(1 for r in rows if r["_prio_n"] == p) for p in PRIO}
     kev_new = sum(1 for r in rows if r.get("CISA KEV įtraukta") and r["CISA KEV įtraukta"] >= since.strftime("%Y-%m-%d"))
-    lines = [f"Patikrinta {meta.get('checked', 0)} naujų CVE, stebimiems gamintojams – {len(rows)} "
+    lines = [f"Checked {meta.get('checked', 0)} new CVEs; {len(rows)} concern the watched vendors "
              f"(P1: {counts[1]}, P2: {counts[2]}, P3: {counts[3]}, P4: {counts[4]}). "
-             f"CISA KEV naujų stebimiems gamintojams: {kev_new}.", ""]
+             f"New CISA KEV entries for these vendors: {kev_new}.", ""]
     for r in urgent:
-        tags = f" `{r['Žymos']}`" if r.get("Žymos") else ""
+        tags = f" `{'; '.join(tags_en(r))}`" if tags_en(r) else ""
         lines.append(f"- **{PRIO[r['_prio_n']][0]}** [{r['CVE']}]({r['Nuoroda']}) – {r['Tiekėjas']}, "
                      f"{r['Produktas / komponentas']}, CVSS {cvss_txt(r.get('CVSS'))}{tags}  \n"
-                     f"  {r['Santrauka (LT)']} **Ką daryti:** {r['Ką daryti']}")
+                     f"  {short_description(r, 400)} **What to do:** {what_to_do(r)}")
     if pages_url:
-        lines += ["", f"Visa suvestinė: {pages_url}"]
-    return f"CVE suvestinė {date}: P1 {counts[1]}, P2 {counts[2]}", "\n".join(lines)
+        lines += ["", f"Full brief: {pages_url}"]
+    return f"CVE brief {date}: P1 {counts[1]}, P2 {counts[2]}", "\n".join(lines)
 
 
 def main():
