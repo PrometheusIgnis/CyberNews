@@ -1,0 +1,12 @@
+{
+ "meta": {
+  "checked": 4,
+  "failed": 0,
+  "watched_rows": 0,
+  "kev_catalog": "2026.12.18",
+  "cve_list_latest": "2026-12-21T10:11:35.264Z"
+ },
+ "since": "2026-12-21T09:55:13Z",
+ "until": "2026-12-21T10:17:48Z",
+ "rows": []
+}
