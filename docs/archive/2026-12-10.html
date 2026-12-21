@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CVE brief – 2026-12-10</title><style>
+:root{--bg:#f6f6f4;--card:#fff;--text:#1a1a1a;--muted:#5f5f5f;--border:rgba(0,0,0,.11);--neutral:#ecece9;--link:#1d5fbf;
+--crit:#b3261e;--crit-bg:#fde8e6;--high:#b24a00;--high-bg:#fff0e3;--med:#7a5600;--med-bg:#fcf3d6;--low:#4d4d4d;--low-bg:#ececec;--ok:#17702f;--ok-bg:#e5f4e9}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--card:#1e1e1e;--text:#ececec;--muted:#a3a3a3;--border:rgba(255,255,255,.13);--neutral:#262626;--link:#86b4ff;
+--crit:#ff8f86;--crit-bg:#3b1714;--high:#ffae73;--high-bg:#3a2313;--med:#f0c95a;--med-bg:#332a10;--low:#c4c4c4;--low-bg:#2b2b2b;--ok:#74d48f;--ok-bg:#153020}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 48px}
+a{color:var(--link)}
+h1{font-size:24px;font-weight:600;margin:0}
+h2{font-size:14px;font-weight:600;color:var(--muted);margin:28px 0 10px}
+.sub{color:var(--muted);font-size:13px;margin:4px 0 16px}
+.banner{display:flex;gap:12px;align-items:center;border-radius:12px;padding:14px 16px}
+.banner .ico{font-size:22px;line-height:1}
+.banner b{display:block;font-size:16px}
+.banner span{font-size:13px}
+.ok{background:var(--ok-bg);color:var(--ok)}.crit{background:var(--crit-bg);color:var(--crit)}
+.high{background:var(--high-bg);color:var(--high)}.med{background:var(--med-bg);color:var(--med)}.low{background:var(--low-bg);color:var(--low)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:12px;margin-top:12px}
+.kpi{background:var(--neutral);border-radius:8px;padding:14px}
+.kpi span{font-size:13px;color:var(--muted)}
+.kpi strong{display:block;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
+.grid{display:grid;gap:8px}
+.prio{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.pill{display:flex;align-items:center;gap:8px;border-radius:8px;padding:10px 12px;font-size:14px}
+.pill strong{margin-left:auto;font-variant-numeric:tabular-nums}
+.pill.zero{background:var(--card);color:var(--muted);border:1px solid var(--border)}
+.vendors{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.vendor{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px}
+.vendor .top{display:flex;font-weight:600}.vendor .top span{margin-left:auto;font-variant-numeric:tabular-nums}
+.vendor p{margin:3px 0 0;font-size:13px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.card .head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.card .cve{font-weight:600;font-size:16px}
+.card .cvss{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+.card p{margin:6px 0 0}
+.card .prod{color:var(--muted);font-size:14px;margin-top:4px}
+.card .meta{font-size:13px;color:var(--muted)}
+.badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.tag{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--neutral);color:var(--text)}
+.newtag{background:transparent;color:var(--link);border:1px solid var(--link);font-weight:600}
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--border);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+input[type=search]{width:100%;max-width:360px;padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit;margin-bottom:10px}
+.empty{color:var(--muted);font-size:14px;margin:0}
+footer{margin-top:32px;font-size:12px;color:var(--muted)}
+footer ul{padding-left:18px;margin:6px 0 0;columns:2}
+@media (max-width:560px){footer ul{columns:1}.card .cvss{margin-left:0}}
+</style></head>
+<body><main>
+<p class="sub"><a href="../">← Latest brief</a></p><h1>CVE brief – 2026-12-10</h1>
+<p class="sub">Period: 2026-12-10 00:00 – 2026-12-11 00:00 (Vilnius time) · Checked hourly</p>
+<div class="banner crit" role="status"><span class="ico" aria-hidden="true">!</span><div><b>Urgent: 2 actively exploited vulnerabilities</b><span>Patch these first</span></div></div>
+<div class="kpis">
+<div class="kpi"><span>New CVEs checked</span><strong>911</strong></div>
+<div class="kpi"><span>Watched vendors</span><strong>14</strong></div>
+<div class="kpi"><span>New in CISA KEV</span><strong>2</strong></div>
+</div>
+<h2>By priority</h2><div class="grid prio"><div class="pill crit">P1 Urgent<strong>2</strong></div><div class="pill high">P2 High<strong>6</strong></div><div class="pill med">P3 Medium<strong>5</strong></div><div class="pill low">P4 Low<strong>1</strong></div></div>
+<h2>Watched vendors</h2><div class="grid vendors"><div class="vendor"><div class="top">Microsoft<span>2</span></div><p>P1: 1 · P2: 1<br>Hyper-V: 0 · Exchange: 0</p></div><div class="vendor"><div class="top">Fortinet<span>12</span></div><p>P1: 1 · P2: 5 · P3: 5 · P4: 1</p></div><div class="vendor"><div class="top">Cisco<span>0</span></div><p>No new entries</p></div><div class="vendor"><div class="top">Trellix<span>0</span></div><p>No new entries</p></div><div class="vendor"><div class="top">VMware<span>0</span></div><p>No new entries<br>vCenter · ESXi · Workstation · Fusion · VCF</p></div><div class="vendor"><div class="top">Check Point<span>0</span></div><p>No new entries</p></div></div>
+<h2>Urgent and high priority (P1, P2)</h2><article class="card">
+<div class="head"><span class="badge crit">P1 Urgent</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-142383">CVE-2026-142383</a><span class="cvss">CVSS 9.8</span></div>
+<p class="prod">Fortinet · FortiWeb</p>
+<p>An improper limitation of a pathname to a restricted directory (&#x27;path traversal&#x27;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.</p>
+<p><b>What to do:</b> Update according to the vendor&#x27;s security advisory.</p>
+<p class="meta">Exploitation: Actively exploited · In CISA KEV since 2026-12-16, due 2026-12-19 · Attack vector: Network · Privileges: None · User interaction: None</p>
+</article><article class="card">
+<div class="head"><span class="badge crit">P1 Urgent</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-105519">CVE-2026-105519</a><span class="cvss">CVSS 8.1</span></div>
+<p class="prod">Microsoft · Microsoft Internet Information Services</p>
+<p>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.</p>
+<p><b>What to do:</b> Install the Microsoft security update (see MSRC).</p>
+<p class="meta">Exploitation: Actively exploited · In CISA KEV since 2026-12-10, due 2026-12-13 · Attack vector: Network · Privileges: None · User interaction: None</p>
+</article><article class="card">
+<div class="head"><span class="badge high">P2 High</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-149137">CVE-2026-149137</a><span class="cvss">CVSS 9.8</span></div>
+<p class="prod">Fortinet · FortiAnalyzer; FortiAnalyzer Cloud; FortiManager; FortiManager Cloud</p>
+<p>An improper limitation of a pathname to a restricted directory (&#x27;path traversal&#x27;) vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an</p>
+<p><b>What to do:</b> Update according to the vendor&#x27;s security advisory.</p>
+<p class="meta">Exploitation: Proof of concept (PoC) available · Attack vector: Network · Privileges: None · User interaction: None</p>
+</article><article class="card">
+<div class="head"><span class="badge high">P2 High</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-139933">CVE-2026-139933</a><span class="cvss">CVSS 9.1</span></div>
+<p class="prod">Microsoft · Microsoft Teams SDK</p>
+<p>Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.</p>
+<p><b>What to do:</b> Install the Microsoft security update (see MSRC).</p>
+<p class="meta">Exploitation: No exploitation observed · Attack vector: Network · Privileges: None · User interaction: None</p>
+</article><article class="card">
+<div class="head"><span class="badge high">P2 High</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-149138">CVE-2026-149138</a><span class="cvss">CVSS 9.1</span></div>
+<p class="prod">Fortinet · FortiAuthenticator</p>
+<p>A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.</p>
+<p><b>What to do:</b> Update according to the vendor&#x27;s security advisory.</p>
+<p class="meta">Exploitation: Functional exploit available · Attack vector: Network · Privileges: None · User interaction: None</p>
+</article><article class="card">
+<div class="head"><span class="badge high">P2 High</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-142388">CVE-2026-142388</a><span class="cvss">CVSS 8.2</span></div>
+<p class="prod">Fortinet · FortiSIEM</p>
+<p>An Improper Neutralization of Special Elements used in an OS Command (&#x27;OS Command Injection&#x27;) vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests.</p>
+<p><b>What to do:</b> Update according to the vendor&#x27;s security advisory.</p>
+<p class="meta">Exploitation: Functional exploit available · Attack vector: Network · Privileges: Low · User interaction: None</p>
+</article><article class="card">
+<div class="head"><span class="badge high">P2 High</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-142384">CVE-2026-142384</a><span class="cvss">CVSS 7.7</span></div>
+<p class="prod">Fortinet · FortiMail; FortiNDR; FortiRecorder; FortiVoice</p>
+<p>An Out-of-bounds Write vulnerability [CWE-787] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder 7.6.0, FortiRecorder 7.2.0 through 7.2.11, FortiVoice 8.0.0 through 8.0.1, FortiVoice 7.4.0 through 7.4.1, FortiVoice 7.2.0 through 7.2.4, FortiVoice 7.0 all versions may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests.</p>
+<p><b>What to do:</b> Update according to the vendor&#x27;s security advisory.</p>
+<p class="meta">Exploitation: Proof of concept (PoC) available · Attack vector: Network · Privileges: None · User interaction: None</p>
+</article><article class="card">
+<div class="head"><span class="badge high">P2 High</span><a class="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-142386">CVE-2026-142386</a><span class="cvss">CVSS 7.5</span></div>
+<p class="prod">Fortinet · FortiSIEM</p>
+<p>A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.</p>
+<p><b>What to do:</b> Update according to the vendor&#x27;s security advisory.</p>
+<p class="meta">Exploitation: Proof of concept (PoC) available · Attack vector: Network · Privileges: Low · User interaction: None</p>
+</article>
+<h2>Medium and low priority (P3, P4)</h2><input id="q" type="search" placeholder="Filter: CVE, vendor, product…" aria-label="Filter the list"><div class="tablewrap"><table id="rest"><thead><tr><th>Priority</th><th>CVE</th><th>Vendor</th><th>Product</th><th>CVSS</th><th>Description</th></tr></thead><tbody><tr><td><span class="badge med">P3 Medium</span></td><td class="num"><a href="https://www.cve.org/CVERecord?id=CVE-2026-149136">CVE-2026-149136</a></td><td>Fortinet</td><td>FortiAnalyzer; FortiManager</td><td class="num">8.3</td><td>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0…</td></tr><tr><td><span class="badge med">P3 Medium</span></td><td class="num"><a href="https://www.cve.org/CVERecord?id=CVE-2026-142392">CVE-2026-142392</a></td><td>Fortinet</td><td>FortiOS</td><td class="num">5.9</td><td>An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to cause a denial of…</td></tr><tr><td><span class="badge med">P3 Medium</span></td><td class="num"><a href="https://www.cve.org/CVERecord?id=CVE-2026-142391">CVE-2026-142391</a></td><td>Fortinet</td><td>FortiOS</td><td class="num">4.9</td><td>An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow a remote unauthenticated attacker…</td></tr><tr><td><span class="badge med">P3 Medium</span></td><td class="num"><a href="https://www.cve.org/CVERecord?id=CVE-2026-142387">CVE-2026-142387</a></td><td>Fortinet</td><td>FortiSIEM</td><td class="num">4.8</td><td>An improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an unauthenticated attacker to disclose a limited set of information via crafted requests.</td></tr><tr><td><span class="badge med">P3 Medium</span></td><td class="num"><a href="https://www.cve.org/CVERecord?id=CVE-2026-142390">CVE-2026-142390</a></td><td>Fortinet</td><td>FortiSIEM</td><td class="num">2.2</td><td>A improper input validation vulnerability in Fortinet FortiSIEM 7.6.0, FortiSIEM 7.5.0 may allow an authenticated attacker to submit invalid parameters via proxied requests.</td></tr><tr><td><span class="badge low">P4 Low</span></td><td class="num"><a href="https://www.cve.org/CVERecord?id=CVE-2026-142389">CVE-2026-142389</a></td><td>Fortinet</td><td>FortiSIEM</td><td class="num">4.2</td><td>An improper neutralization of script-related html tags in a web page vulnerability in Fortinet FortiSIEM 7.5.0 may allow a privileged attacker to perform an XSS attack</td></tr></tbody></table></div>
+<footer>
+<p>Sources: CVE List V5 (updated 12-21 13:30) · CISA KEV catalog v2026.12.18</p>
+<p>Priorities: P1 – in CISA KEV or actively exploited; P2 – CVSS ≥ 9, or PoC and CVSS ≥ 7; P3 – CVSS ≥ 7 or PoC; P4 – everything else.</p>
+<p>Previous briefs:</p><ul><li><a href="2026-12-21.html">2026-12-21</a></li><li><a href="2026-12-20.html">2026-12-20</a></li><li><a href="2026-12-19.html">2026-12-19</a></li><li><a href="2026-12-18.html">2026-12-18</a></li><li><a href="2026-12-17.html">2026-12-17</a></li><li><a href="2026-12-16.html">2026-12-16</a></li><li><a href="2026-12-15.html">2026-12-15</a></li><li><a href="2026-12-14.html">2026-12-14</a></li><li><a href="2026-12-13.html">2026-12-13</a></li><li><a href="2026-12-12.html">2026-12-12</a></li><li><a href="2026-12-11.html">2026-12-11</a></li><li><a href="2026-12-10.html">2026-12-10</a></li><li><a href="2026-12-09.html">2026-12-09</a></li><li><a href="2026-12-08.html">2026-12-08</a></li><li><a href="2026-12-07.html">2026-12-07</a></li></ul>
+</footer>
+</main><script>
+const q=document.getElementById('q');
+if(q){q.addEventListener('input',()=>{const t=q.value.toLowerCase();
+document.querySelectorAll('#rest tbody tr').forEach(r=>{r.style.display=r.textContent.toLowerCase().includes(t)?'':'none'})})}
+</script></body></html>

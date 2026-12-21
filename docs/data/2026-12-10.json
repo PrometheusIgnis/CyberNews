@@ -1,0 +1,632 @@
+{
+ "runs": [
+  {
+   "meta": {
+    "checked": 72,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-09T22:00:00Z",
+   "until": "2026-12-09T23:00:00Z",
+   "rows": [
+    {
+     "Prioritetas": "P1 Skubu",
+     "CVE": "CVE-2026-142383",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiWeb",
+     "Santrauka (LT)": "FortiWeb: kelio apėjimas (path traversal), autentifikacijos apėjimas. Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.8,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Aktyviai išnaudojamas",
+     "CISA KEV įtraukta": "2026-12-16",
+     "KEV terminas": "2026-12-19",
+     "Ransomware (KEV)": "Nežinoma",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-22",
+     "Paveikti produktai": "FortiWeb",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142383",
+     "Aprašymas (EN)": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "_prio_n": 1
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-149137",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiAnalyzer; FortiAnalyzer Cloud; FortiManager; FortiManager Cloud",
+     "Santrauka (LT)": "FortiAnalyzer: kelio apėjimas (path traversal). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.8,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Yra koncepcijos įrodymas (PoC)",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-22",
+     "Paveikti produktai": "FortiAnalyzer; FortiAnalyzer Cloud; FortiManager; FortiManager Cloud",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149137",
+     "Aprašymas (EN)": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an ",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-149138",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiAuthenticator",
+     "Santrauka (LT)": "FortiAuthenticator: silpnas slaptažodžio mechanizmas. Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.1,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Yra veikiantis išnaudojimo kodas",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-640",
+     "Paveikti produktai": "FortiAuthenticator",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149138",
+     "Aprašymas (EN)": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-142388",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiSIEM",
+     "Santrauka (LT)": "FortiSIEM: komandų vykdymas / injekcija. Išnaudojama tinklu, reikia prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 8.2,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Žemos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Yra veikiantis išnaudojimo kodas",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-78",
+     "Paveikti produktai": "FortiSIEM",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142388",
+     "Aprašymas (EN)": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests.",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-142386",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiSIEM",
+     "Santrauka (LT)": "FortiSIEM: informacijos atskleidimas. Išnaudojama tinklu, reikia prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.5,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Žemos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Yra koncepcijos įrodymas (PoC)",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-284",
+     "Paveikti produktai": "FortiSIEM",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142386",
+     "Aprašymas (EN)": "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149136",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiAnalyzer; FortiManager",
+     "Santrauka (LT)": "FortiAnalyzer: autentifikacijos apėjimas. Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 8.3,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-287",
+     "Paveikti produktai": "FortiAnalyzer; FortiManager",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149136",
+     "Aprašymas (EN)": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-142392",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiOS",
+     "Santrauka (LT)": "FortiOS: paslaugos trikdymas (DoS). Išnaudojama tinklu be prisijungimo, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 5.9,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Yra koncepcijos įrodymas (PoC)",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-834",
+     "Paveikti produktai": "FortiOS",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142392",
+     "Aprašymas (EN)": "An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to cause a denial of service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server.",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-142391",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiOS",
+     "Santrauka (LT)": "FortiOS: pažeidžiamumas (žr. originalų aprašymą). Išnaudojama tinklu be prisijungimo, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 4.9,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Yra koncepcijos įrodymas (PoC)",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-358",
+     "Paveikti produktai": "FortiOS",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142391",
+     "Aprašymas (EN)": "An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to gain improper access control via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker owned malicious server.",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-142387",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiSIEM",
+     "Santrauka (LT)": "FortiSIEM: pažeidžiamumas (žr. originalų aprašymą). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 4.8,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Yra koncepcijos įrodymas (PoC)",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-284",
+     "Paveikti produktai": "FortiSIEM",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142387",
+     "Aprašymas (EN)": "An improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an unauthenticated attacker to disclose a limited set of information via crafted requests.",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-142390",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiSIEM",
+     "Santrauka (LT)": "FortiSIEM: pažeidžiamumas (žr. originalų aprašymą). Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 2.2,
+     "Sunkumas": "Žemas",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Aukštos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Yra koncepcijos įrodymas (PoC)",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-20",
+     "Paveikti produktai": "FortiSIEM",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142390",
+     "Aprašymas (EN)": "A improper input validation vulnerability in Fortinet FortiSIEM 7.6.0, FortiSIEM 7.5.0 may allow an authenticated attacker to submit invalid parameters via proxied requests.",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P4 Žemas",
+     "CVE": "CVE-2026-142389",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiSIEM",
+     "Santrauka (LT)": "FortiSIEM: kryžminis scenarijus (XSS). Išnaudojama tinklu, reikia prisijungimo, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 4.2,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Aukštos teisės",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-09",
+     "CWE": "CWE-80",
+     "Paveikti produktai": "FortiSIEM",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142389",
+     "Aprašymas (EN)": "An improper neutralization of script-related html tags in a web page vulnerability in Fortinet FortiSIEM 7.5.0 may allow a privileged attacker to perform an XSS attack",
+     "_prio_n": 4
+    }
+   ]
+  },
+  {
+   "meta": {
+    "checked": 3,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-09T23:00:00Z",
+   "until": "2026-12-10T00:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 38,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T00:00:00Z",
+   "until": "2026-12-10T01:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 22,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T01:00:00Z",
+   "until": "2026-12-10T02:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 10,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T02:00:00Z",
+   "until": "2026-12-10T03:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 17,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T03:00:00Z",
+   "until": "2026-12-10T04:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 31,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T04:00:00Z",
+   "until": "2026-12-10T05:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T05:00:00Z",
+   "until": "2026-12-10T06:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 63,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T06:00:00Z",
+   "until": "2026-12-10T07:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 29,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T07:00:00Z",
+   "until": "2026-12-10T08:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 20,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T08:00:00Z",
+   "until": "2026-12-10T09:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 24,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T09:00:00Z",
+   "until": "2026-12-10T10:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 49,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T10:00:00Z",
+   "until": "2026-12-10T11:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 42,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T11:00:00Z",
+   "until": "2026-12-10T12:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 49,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T12:00:00Z",
+   "until": "2026-12-10T13:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 15,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T13:00:00Z",
+   "until": "2026-12-10T14:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 164,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T14:00:00Z",
+   "until": "2026-12-10T15:00:00Z",
+   "rows": [
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-142384",
+     "Tiekėjas": "Fortinet",
+     "Produktas / komponentas": "FortiMail; FortiNDR; FortiRecorder; FortiVoice",
+     "Santrauka (LT)": "FortiMail: savavališko kodo vykdymas, rašymas už atminties ribų / perpildymas. Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.7,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Yra koncepcijos įrodymas (PoC)",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-10",
+     "CWE": "CWE-787",
+     "Paveikti produktai": "FortiMail; FortiNDR; FortiRecorder; FortiVoice",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-142384",
+     "Aprašymas (EN)": "An Out-of-bounds Write vulnerability [CWE-787] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder 7.6.0, FortiRecorder 7.2.0 through 7.2.11, FortiVoice 8.0.0 through 8.0.1, FortiVoice 7.4.0 through 7.4.1, FortiVoice 7.2.0 through 7.2.4, FortiVoice 7.0 all versions may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests.",
+     "_prio_n": 2
+    }
+   ]
+  },
+  {
+   "meta": {
+    "checked": 47,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T15:00:00Z",
+   "until": "2026-12-10T16:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 66,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T16:00:00Z",
+   "until": "2026-12-10T17:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 47,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T17:00:00Z",
+   "until": "2026-12-10T18:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 39,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T18:00:00Z",
+   "until": "2026-12-10T19:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 50,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T19:00:00Z",
+   "until": "2026-12-10T20:00:00Z",
+   "rows": [
+    {
+     "Prioritetas": "P1 Skubu",
+     "CVE": "CVE-2026-105519",
+     "Tiekėjas": "Microsoft",
+     "Produktas / komponentas": "Microsoft Internet Information Services",
+     "Santrauka (LT)": "Microsoft Internet Information Services: nuotolinis kodo vykdymas (RCE). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Įdiegti Microsoft saugumo atnaujinimą (žr. MSRC).",
+     "CVSS": 8.1,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Aktyviai išnaudojamas",
+     "CISA KEV įtraukta": "2026-12-10",
+     "KEV terminas": "2026-12-13",
+     "Ransomware (KEV)": "Nežinoma",
+     "Žymos": "",
+     "Paskelbta": "2026-12-10",
+     "CWE": "CWE-41",
+     "Paveikti produktai": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Window",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
+     "Aprašymas (EN)": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+     "_prio_n": 1
+    }
+   ]
+  },
+  {
+   "meta": {
+    "checked": 6,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T20:00:00Z",
+   "until": "2026-12-10T21:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T21:00:00Z",
+   "until": "2026-12-10T22:00:00Z",
+   "rows": [
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-139933",
+     "Tiekėjas": "Microsoft",
+     "Produktas / komponentas": "Microsoft Teams SDK",
+     "Santrauka (LT)": "Microsoft Teams SDK: klastojimas (spoofing). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Įdiegti Microsoft saugumo atnaujinimą (žr. MSRC).",
+     "CVSS": 9.1,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-10",
+     "CWE": "CWE-347",
+     "Paveikti produktai": "Microsoft Teams SDK",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-139933",
+     "Aprašymas (EN)": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+     "_prio_n": 2
+    }
+   ]
+  }
+ ]
+}

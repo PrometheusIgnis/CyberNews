@@ -1,0 +1,605 @@
+{
+ "runs": [
+  {
+   "meta": {
+    "checked": 22,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T22:00:00Z",
+   "until": "2026-12-16T23:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 12,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T23:00:00Z",
+   "until": "2026-12-17T00:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T00:00:00Z",
+   "until": "2026-12-17T01:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 56,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T01:00:00Z",
+   "until": "2026-12-17T02:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 50,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T02:00:00Z",
+   "until": "2026-12-17T03:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T03:00:00Z",
+   "until": "2026-12-17T04:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 13,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T04:00:00Z",
+   "until": "2026-12-17T05:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 6,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T05:00:00Z",
+   "until": "2026-12-17T06:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 21,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T06:00:00Z",
+   "until": "2026-12-17T07:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 12,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T07:00:00Z",
+   "until": "2026-12-17T08:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 26,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T08:00:00Z",
+   "until": "2026-12-17T09:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 39,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T09:00:00Z",
+   "until": "2026-12-17T10:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 19,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T10:00:00Z",
+   "until": "2026-12-17T11:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 35,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T11:00:00Z",
+   "until": "2026-12-17T12:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 94,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T12:00:00Z",
+   "until": "2026-12-17T13:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 8,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T13:00:00Z",
+   "until": "2026-12-17T14:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 28,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T14:00:00Z",
+   "until": "2026-12-17T15:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 29,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T15:00:00Z",
+   "until": "2026-12-17T16:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 87,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T16:00:00Z",
+   "until": "2026-12-17T17:00:00Z",
+   "rows": [
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-149556",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Cloud Foundation (ESX); VMware ESX; VMware Fusion; VMware Telco Cloud Platform (ESX); VMware Workstation",
+     "Santrauka (LT)": "VMware Cloud Foundation (ESX): savavališko kodo vykdymas. Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.3,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-119",
+     "Paveikti produktai": "VMware Cloud Foundation (ESX); VMware ESX; VMware Fusion; VMware Telco Cloud Platform (ESX); VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149556",
+     "Aprašymas (EN)": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host. VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5 VMware Telco Cloud Platform (ESX) 5.0.x: affected (see advisory for remediation) VMware Telco Cloud Platform (ESX) 5.1.x: affected (see advisory for reme",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-149557",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Fusion; VMware Workstation",
+     "Santrauka (LT)": "VMware Fusion: savavališko kodo vykdymas, rašymas už atminties ribų / perpildymas. Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.3,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-122",
+     "Paveikti produktai": "VMware Fusion; VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149557",
+     "Aprašymas (EN)": "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this issue to execute code on the host. 9PFS is disabled by default. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-149558",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Fusion; VMware Workstation",
+     "Santrauka (LT)": "VMware Fusion: savavališko kodo vykdymas, rašymas už atminties ribų / perpildymas. Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.3,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-787",
+     "Paveikti produktai": "VMware Fusion; VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149558",
+     "Aprašymas (EN)": "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this issue to execute code on the host. Virtual machines using other network adapter types are not affected. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149565",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Cloud Foundation (vCenter); VMware Telco Cloud Infrastructure (vCenter); VMware Telco Cloud Platform (vCenter); VMware vCenter",
+     "Santrauka (LT)": "VMware Cloud Foundation (vCenter): pažeidžiamumas (žr. originalų aprašymą). Išnaudojama tinklu be prisijungimo, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 8.8,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-78",
+     "Paveikti produktai": "VMware Cloud Foundation (vCenter); VMware Telco Cloud Infrastructure (vCenter); VMware Telco Cloud Platform (vCenter); VMware vCenter",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149565",
+     "Aprašymas (EN)": "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediatio",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149568",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Fusion; VMware Remote Console; VMware Workstation",
+     "Santrauka (LT)": "VMware Fusion: savavališko kodo vykdymas, rašymas už atminties ribų / perpildymas. Išnaudojama tinklu be prisijungimo, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 8.8,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-787",
+     "Paveikti produktai": "VMware Fusion; VMware Remote Console; VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149568",
+     "Aprašymas (EN)": "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Remote Console 13.x: fixed in 13.1.2",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149559",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Workstation",
+     "Santrauka (LT)": "VMware Workstation: pažeidžiamumas (žr. originalų aprašymą). Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 8.1,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-59",
+     "Paveikti produktai": "VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149559",
+     "Aprašymas (EN)": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared folder. VMware Workstation 26H1: fixed in 26H2",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149560",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Workstation",
+     "Santrauka (LT)": "VMware Workstation: teisių išplėtimas. Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.8,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Žemos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-269",
+     "Paveikti produktai": "VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149560",
+     "Aprašymas (EN)": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM. VMware Workstation 26H1: fixed in 26H2",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149561",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Workstation",
+     "Santrauka (LT)": "VMware Workstation: teisių išplėtimas. Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.8,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Žemos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-426",
+     "Paveikti produktai": "VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149561",
+     "Aprašymas (EN)": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service caused by the use of untrusted environment variables. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM. VMware Workstation 26H1: fixed in 26H2",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149562",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Workstation",
+     "Santrauka (LT)": "VMware Workstation: pažeidžiamumas (žr. originalų aprašymą). Reikia vietinės prieigos, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.3,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-22",
+     "Paveikti produktai": "VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149562",
+     "Aprašymas (EN)": "VMware Workstation contains a directory-traversal vulnerability in the handling of the log file path in VMX configuration files. A malicious actor who convinces a local user to open and power on a crafted VMX file may be able to write arbitrary files outside the virtual machine directory on the host with that user's privileges. VMware Workstation 26H1: fixed in 26H2",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149566",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Cloud Foundation (vCenter); VMware Telco Cloud Infrastructure (vCenter); VMware Telco Cloud Platform (vCenter); VMware vCenter",
+     "Santrauka (LT)": "VMware Cloud Foundation (vCenter): pažeidžiamumas (žr. originalų aprašymą). Išnaudojama tinklu, reikia prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.2,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Aukštos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-78",
+     "Paveikti produktai": "VMware Cloud Foundation (vCenter); VMware Telco Cloud Infrastructure (vCenter); VMware Telco Cloud Platform (vCenter); VMware vCenter",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149566",
+     "Aprašymas (EN)": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediatio",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-149567",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Cloud Foundation (vCenter); VMware Telco Cloud Infrastructure (vCenter); VMware Telco Cloud Platform (vCenter); VMware vCenter",
+     "Santrauka (LT)": "VMware Cloud Foundation (vCenter): serverio užklausų klastojimas (SSRF). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.2,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-918",
+     "Paveikti produktai": "VMware Cloud Foundation (vCenter); VMware Telco Cloud Infrastructure (vCenter); VMware Telco Cloud Platform (vCenter); VMware vCenter",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149567",
+     "Aprašymas (EN)": "VMware vCenter contains a server-side request forgery (SSRF) vulnerability in the API Gateway. A malicious actor with network access to vCenter may be able to reach certain internal services without authentication. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation) VMware Tel",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P4 Žemas",
+     "CVE": "CVE-2026-149563",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Fusion; VMware Workstation",
+     "Santrauka (LT)": "VMware Fusion: paslaugos trikdymas (DoS). Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 6,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Aukštos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-476",
+     "Paveikti produktai": "VMware Fusion; VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149563",
+     "Aprašymas (EN)": "VMware Workstation and Fusion contain a NULL pointer dereference vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine may be able to exploit this issue to crash the VMX process, resulting in a denial-of-service condition. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2",
+     "_prio_n": 4
+    },
+    {
+     "Prioritetas": "P4 Žemas",
+     "CVE": "CVE-2026-149564",
+     "Tiekėjas": "VMware",
+     "Produktas / komponentas": "VMware Workstation",
+     "Santrauka (LT)": "VMware Workstation: skaitymas už atminties ribų, paslaugos trikdymas (DoS). Reikia vietinės prieigos.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 4.4,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Vietinė prieiga",
+     "Prisijungimas": "Aukštos teisės",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-17",
+     "CWE": "CWE-125",
+     "Paveikti produktai": "VMware Workstation",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-149564",
+     "Aprašymas (EN)": "VMware Workstation contains an out-of-bounds read vulnerability in the hcmon driver. A malicious actor with non-administrative local access to the host may be able to exploit this issue to cause a denial of service on the host. VMware Workstation 26H1: fixed in 26H2",
+     "_prio_n": 4
+    }
+   ]
+  },
+  {
+   "meta": {
+    "checked": 17,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T17:00:00Z",
+   "until": "2026-12-17T18:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 102,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T18:00:00Z",
+   "until": "2026-12-17T19:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 109,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T19:00:00Z",
+   "until": "2026-12-17T20:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 15,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T20:00:00Z",
+   "until": "2026-12-17T21:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 10,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-17T21:00:00Z",
+   "until": "2026-12-17T22:00:00Z",
+   "rows": []
+  }
+ ]
+}

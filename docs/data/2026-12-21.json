@@ -2,26 +2,170 @@
  "runs": [
   {
    "meta": {
-    "checked": 11,
+    "checked": 4,
     "failed": 0,
-    "watched_rows": 0,
     "kev_catalog": "2026.12.18",
-    "cve_list_latest": "2026-12-21T11:18:17.653Z"
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
    },
-   "since": "2026-12-21T10:17:48Z",
-   "until": "2026-12-21T11:26:38Z",
+   "since": "2026-12-20T22:00:00Z",
+   "until": "2026-12-20T23:00:00Z",
    "rows": []
   },
   {
    "meta": {
-    "checked": 0,
+    "checked": 33,
     "failed": 0,
-    "watched_rows": 0,
     "kev_catalog": "2026.12.18",
-    "cve_list_latest": "2026-12-21T11:25:21.936Z"
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
    },
-   "since": "2026-12-21T11:26:38Z",
-   "until": "2026-12-21T11:32:11Z",
+   "since": "2026-12-20T23:00:00Z",
+   "until": "2026-12-21T00:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T00:00:00Z",
+   "until": "2026-12-21T01:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 6,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T01:00:00Z",
+   "until": "2026-12-21T02:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 5,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T02:00:00Z",
+   "until": "2026-12-21T03:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 86,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T03:00:00Z",
+   "until": "2026-12-21T04:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T04:00:00Z",
+   "until": "2026-12-21T05:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T05:00:00Z",
+   "until": "2026-12-21T06:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 61,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T06:00:00Z",
+   "until": "2026-12-21T07:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T07:00:00Z",
+   "until": "2026-12-21T08:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 22,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T08:00:00Z",
+   "until": "2026-12-21T09:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 14,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T09:00:00Z",
+   "until": "2026-12-21T10:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 11,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T10:00:00Z",
+   "until": "2026-12-21T11:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 5,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-21T11:00:00Z",
+   "until": "2026-12-21T11:36:26Z",
    "rows": []
   }
  ]

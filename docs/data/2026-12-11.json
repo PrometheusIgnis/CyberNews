@@ -1,0 +1,292 @@
+{
+ "runs": [
+  {
+   "meta": {
+    "checked": 16,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T22:00:00Z",
+   "until": "2026-12-10T23:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 51,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-10T23:00:00Z",
+   "until": "2026-12-11T00:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 5,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T00:00:00Z",
+   "until": "2026-12-11T01:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 17,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T01:00:00Z",
+   "until": "2026-12-11T02:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 3,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T02:00:00Z",
+   "until": "2026-12-11T03:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 2,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T03:00:00Z",
+   "until": "2026-12-11T04:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 2,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T04:00:00Z",
+   "until": "2026-12-11T05:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 2,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T05:00:00Z",
+   "until": "2026-12-11T06:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 24,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T06:00:00Z",
+   "until": "2026-12-11T07:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 12,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T07:00:00Z",
+   "until": "2026-12-11T08:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 25,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T08:00:00Z",
+   "until": "2026-12-11T09:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 9,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T09:00:00Z",
+   "until": "2026-12-11T10:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 18,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T10:00:00Z",
+   "until": "2026-12-11T11:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 11,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T11:00:00Z",
+   "until": "2026-12-11T12:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 11,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T12:00:00Z",
+   "until": "2026-12-11T13:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 3,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T13:00:00Z",
+   "until": "2026-12-11T14:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 19,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T14:00:00Z",
+   "until": "2026-12-11T15:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 19,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T15:00:00Z",
+   "until": "2026-12-11T16:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 32,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T16:00:00Z",
+   "until": "2026-12-11T17:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 20,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T17:00:00Z",
+   "until": "2026-12-11T18:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 2,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T18:00:00Z",
+   "until": "2026-12-11T19:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 67,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T19:00:00Z",
+   "until": "2026-12-11T20:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 37,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T20:00:00Z",
+   "until": "2026-12-11T21:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 33,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-11T21:00:00Z",
+   "until": "2026-12-11T22:00:00Z",
+   "rows": []
+  }
+ ]
+}

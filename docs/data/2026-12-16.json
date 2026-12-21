@@ -1,0 +1,413 @@
+{
+ "runs": [
+  {
+   "meta": {
+    "checked": 26,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-15T22:00:00Z",
+   "until": "2026-12-15T23:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 236,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-15T23:00:00Z",
+   "until": "2026-12-16T00:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 7,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T00:00:00Z",
+   "until": "2026-12-16T01:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 0,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T01:00:00Z",
+   "until": "2026-12-16T02:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 11,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T02:00:00Z",
+   "until": "2026-12-16T03:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 17,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T03:00:00Z",
+   "until": "2026-12-16T04:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 8,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T04:00:00Z",
+   "until": "2026-12-16T05:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 7,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T05:00:00Z",
+   "until": "2026-12-16T06:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 5,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T06:00:00Z",
+   "until": "2026-12-16T07:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 22,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T07:00:00Z",
+   "until": "2026-12-16T08:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 98,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T08:00:00Z",
+   "until": "2026-12-16T09:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 43,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T09:00:00Z",
+   "until": "2026-12-16T10:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 45,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T10:00:00Z",
+   "until": "2026-12-16T11:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 26,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T11:00:00Z",
+   "until": "2026-12-16T12:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 20,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T12:00:00Z",
+   "until": "2026-12-16T13:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 16,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T13:00:00Z",
+   "until": "2026-12-16T14:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 58,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T14:00:00Z",
+   "until": "2026-12-16T15:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 73,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T15:00:00Z",
+   "until": "2026-12-16T16:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 288,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T16:00:00Z",
+   "until": "2026-12-16T17:00:00Z",
+   "rows": [
+    {
+     "Prioritetas": "P1 Skubu",
+     "CVE": "CVE-2026-131524",
+     "Tiekėjas": "Cisco",
+     "Produktas / komponentas": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Santrauka (LT)": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software: savavališko kodo vykdymas, paslaugos trikdymas (DoS). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 10,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Aktyviai išnaudojamas",
+     "CISA KEV įtraukta": "2026-12-16",
+     "KEV terminas": "2026-12-19",
+     "Ransomware (KEV)": "Nežinoma",
+     "Žymos": "",
+     "Paskelbta": "2026-12-16",
+     "CWE": "CWE-122",
+     "Paveikti produktai": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
+     "Aprašymas (EN)": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r \r This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+     "_prio_n": 1
+    },
+    {
+     "Prioritetas": "P3 Vidutinis",
+     "CVE": "CVE-2026-131525",
+     "Tiekėjas": "Cisco",
+     "Produktas / komponentas": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Santrauka (LT)": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software: autentifikacijos apėjimas. Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 7.4,
+     "Sunkumas": "Aukštas",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-16",
+     "CWE": "CWE-1259",
+     "Paveikti produktai": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-131525",
+     "Aprašymas (EN)": "A vulnerability in the remote access SSL VPN user authentication process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection with no authentication required.\r \r This vulnerability is due to a logic error during user authentication. An attacker could exploit this vulnerability by authenticating with a password that could be rejected and leave a stale remote access VPN authentication handle. A successful exploit could allow the attacker to reuse the remote access VPN authentication handle and connect with no authentication.",
+     "_prio_n": 3
+    },
+    {
+     "Prioritetas": "P4 Žemas",
+     "CVE": "CVE-2026-131526",
+     "Tiekėjas": "Cisco",
+     "Produktas / komponentas": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Santrauka (LT)": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software: paslaugos trikdymas (DoS). Išnaudojama tinklu be prisijungimo, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 6.8,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-16",
+     "CWE": "CWE-1294",
+     "Paveikti produktai": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-131526",
+     "Aprašymas (EN)": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to cancel the in-progress multifactor authentication or password challenge login of another user.\r \r This vulnerability is due to predictable fields in the authentication request. An attacker could exploit this vulnerability by starting a malicious remote access SSL VPN login for reconnaissance purposes. A successful exploit could allow the attacker to predict login authentication fields and cancel future login requests, resulting in a denial of service (DoS) condition for the targeted user.",
+     "_prio_n": 4
+    },
+    {
+     "Prioritetas": "P4 Žemas",
+     "CVE": "CVE-2026-131527",
+     "Tiekėjas": "Cisco",
+     "Produktas / komponentas": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Santrauka (LT)": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software: pažeidžiamumas (žr. originalų aprašymą). Išnaudojama tinklu be prisijungimo, reikia vartotojo veiksmo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 6.8,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Reikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-16",
+     "CWE": "CWE-1294",
+     "Paveikti produktai": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-131527",
+     "Aprašymas (EN)": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack an in-progress login attempt by another user and successfully connect with no password.\r \r This vulnerability is due to incorrect generation and validation of the login request. An attacker could exploit this vulnerability by generating a login request that refers to a previously staged remote access SSL VPN authentication handle. A successful exploit could allow the attacker to hijack the connection of another user without authentication.",
+     "_prio_n": 4
+    },
+    {
+     "Prioritetas": "P4 Žemas",
+     "CVE": "CVE-2026-131529",
+     "Tiekėjas": "Cisco",
+     "Produktas / komponentas": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Santrauka (LT)": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software: pažeidžiamumas (žr. originalų aprašymą). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 5.3,
+     "Sunkumas": "Vidutinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-16",
+     "CWE": "CWE-187",
+     "Paveikti produktai": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-131529",
+     "Aprašymas (EN)": "A vulnerability in the remote access SSL VPN authentication feature of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack a pending VPN session of another user.\r \r This vulnerability is due to an insufficient string comparison. An attacker could exploit this vulnerability by sending crafted HTTP traffic to an affected device. A successful exploit could allow the attacker to hijack a pending VPN session of another user.",
+     "_prio_n": 4
+    }
+   ]
+  },
+  {
+   "meta": {
+    "checked": 25,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T17:00:00Z",
+   "until": "2026-12-16T18:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 78,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T18:00:00Z",
+   "until": "2026-12-16T19:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 20,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T19:00:00Z",
+   "until": "2026-12-16T20:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 51,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T20:00:00Z",
+   "until": "2026-12-16T21:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 100,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-16T21:00:00Z",
+   "until": "2026-12-16T22:00:00Z",
+   "rows": []
+  }
+ ]
+}

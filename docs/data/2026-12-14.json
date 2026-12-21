@@ -1,0 +1,365 @@
+{
+ "runs": [
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-13T22:00:00Z",
+   "until": "2026-12-13T23:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 17,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-13T23:00:00Z",
+   "until": "2026-12-14T00:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 3,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T00:00:00Z",
+   "until": "2026-12-14T01:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T01:00:00Z",
+   "until": "2026-12-14T02:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 28,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T02:00:00Z",
+   "until": "2026-12-14T03:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T03:00:00Z",
+   "until": "2026-12-14T04:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T04:00:00Z",
+   "until": "2026-12-14T05:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 7,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T05:00:00Z",
+   "until": "2026-12-14T06:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 4,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T06:00:00Z",
+   "until": "2026-12-14T07:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 7,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T07:00:00Z",
+   "until": "2026-12-14T08:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 8,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T08:00:00Z",
+   "until": "2026-12-14T09:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 16,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T09:00:00Z",
+   "until": "2026-12-14T10:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 9,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T10:00:00Z",
+   "until": "2026-12-14T11:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 22,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T11:00:00Z",
+   "until": "2026-12-14T12:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 71,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T12:00:00Z",
+   "until": "2026-12-14T13:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 14,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T13:00:00Z",
+   "until": "2026-12-14T14:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 72,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T14:00:00Z",
+   "until": "2026-12-14T15:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 10,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T15:00:00Z",
+   "until": "2026-12-14T16:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 34,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T16:00:00Z",
+   "until": "2026-12-14T17:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 21,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T17:00:00Z",
+   "until": "2026-12-14T18:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 28,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T18:00:00Z",
+   "until": "2026-12-14T19:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 13,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T19:00:00Z",
+   "until": "2026-12-14T20:00:00Z",
+   "rows": [
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-13403",
+     "Tiekėjas": "Trellix",
+     "Produktas / komponentas": "Trellix HX Console",
+     "Santrauka (LT)": "Trellix HX Console: pažeidžiamumas (žr. originalų aprašymą). Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 10,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-14",
+     "CWE": "CWE-918",
+     "Paveikti produktai": "Trellix HX Console",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-13403",
+     "Aprašymas (EN)": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-107101",
+     "Tiekėjas": "Trellix",
+     "Produktas / komponentas": "Trellix HX Console",
+     "Santrauka (LT)": "Trellix HX Console: autentifikacijos apėjimas. Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.2,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-14",
+     "CWE": "CWE-290",
+     "Paveikti produktai": "Trellix HX Console",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-107101",
+     "Aprašymas (EN)": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+     "_prio_n": 2
+    },
+    {
+     "Prioritetas": "P2 Aukštas",
+     "CVE": "CVE-2026-107105",
+     "Tiekėjas": "Trellix",
+     "Produktas / komponentas": "Trellix HX Console",
+     "Santrauka (LT)": "Trellix HX Console: apsaugos apėjimas. Išnaudojama tinklu be prisijungimo.",
+     "Ką daryti": "Atnaujinti pagal gamintojo saugumo biuletenį.",
+     "CVSS": 9.2,
+     "Sunkumas": "Kritinis",
+     "Ataka": "Tinklu",
+     "Prisijungimas": "Nereikia",
+     "Vartotojo veiksmas": "Nereikia",
+     "Išnaudojimas": "Išnaudojimo nepastebėta",
+     "CISA KEV įtraukta": "",
+     "KEV terminas": "",
+     "Ransomware (KEV)": "",
+     "Žymos": "",
+     "Paskelbta": "2026-12-14",
+     "CWE": "CWE-288",
+     "Paveikti produktai": "Trellix HX Console",
+     "Nuoroda": "https://www.cve.org/CVERecord?id=CVE-2026-107105",
+     "Aprašymas (EN)": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+     "_prio_n": 2
+    }
+   ]
+  },
+  {
+   "meta": {
+    "checked": 14,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T20:00:00Z",
+   "until": "2026-12-14T21:00:00Z",
+   "rows": []
+  },
+  {
+   "meta": {
+    "checked": 386,
+    "failed": 0,
+    "kev_catalog": "2026.12.18",
+    "cve_list_latest": "2026-12-21T11:30:50.061Z",
+    "backfill": true
+   },
+   "since": "2026-12-14T21:00:00Z",
+   "until": "2026-12-14T22:00:00Z",
+   "rows": []
+  }
+ ]
+}
