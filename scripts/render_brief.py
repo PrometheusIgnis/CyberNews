@@ -1,11 +1,11 @@
-"""Turns rows.json from cve_pipeline.py into a static English HTML brief (GitHub Pages) and an issue body for P1/P2."""
+"""Turns rows.json from cve_pipeline.py (one hourly check) into a rolling 24-hour English HTML brief, a daily archive page and an issue body for new P1/P2."""
 import argparse
 import glob
 import html
 import json
 import os
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 VLN = ZoneInfo("Europe/Vilnius")
@@ -21,6 +21,7 @@ ATTACK = {"Tinklu": "Network", "Gretimu tinklu": "Adjacent network", "Vietinė p
 PRIV = {"Nereikia": "None", "Žemos teisės": "Low", "Aukštos teisės": "High"}
 UI = {"Nereikia": "None", "Reikia": "Required"}
 TAGS = {"Debesų paslauga": "Cloud service"}
+NEW_TAG = ' <span class="tag newtag">New</span>'
 
 CSS = """
 :root{--bg:#f6f6f4;--card:#fff;--text:#1a1a1a;--muted:#5f5f5f;--border:rgba(0,0,0,.11);--neutral:#ecece9;--link:#1d5fbf;
@@ -62,6 +63,7 @@ h2{font-size:14px;font-weight:600;color:var(--muted);margin:28px 0 10px}
 .card .meta{font-size:13px;color:var(--muted)}
 .badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
 .tag{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--neutral);color:var(--text)}
+.newtag{background:transparent;color:var(--link);border:1px solid var(--link);font-weight:600}
 .tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--border);border-radius:12px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top}
@@ -141,9 +143,9 @@ def banner(counts, total):
     return "ok", "✓", "No urgent action needed", "No new CVEs for the watched vendors in this period"
 
 
-def card(r):
+def card(r, is_new):
     label, cls = PRIO[r["_prio_n"]]
-    tags = "".join(f'<span class="tag">{e(t)}</span>' for t in tags_en(r))
+    tags = ('<span class="tag newtag">New</span>' if is_new else "") + "".join(f'<span class="tag">{e(t)}</span>' for t in tags_en(r))
     kev = ""
     if r.get("CISA KEV įtraukta"):
         kev = f" · In CISA KEV since {e(r['CISA KEV įtraukta'])}, due {e(r.get('KEV terminas'))}"
@@ -163,8 +165,11 @@ def card(r):
 </article>"""
 
 
-def page(rows, meta, since, until, archive_prefix, archive_names, home_link):
-    date = until.strftime("%Y-%m-%d")
+def archive_label(n):
+    return n if len(n) == 10 else f"{n[:10]} {n[11:13]}:{n[13:15]}"
+
+
+def page(rows, meta, since, until, heading, checked, failed, archive_prefix, archive_names, home_link, new_ids):
     counts = {p: sum(1 for r in rows if r["_prio_n"] == p) for p in PRIO}
     kev_new = [r for r in rows if r.get("CISA KEV įtraukta") and r["CISA KEV įtraukta"] >= since.strftime("%Y-%m-%d")]
     cls, ico, title, sub = banner(counts, len(rows))
@@ -189,11 +194,12 @@ def page(rows, meta, since, until, archive_prefix, archive_names, home_link):
 
     urgent = [r for r in rows if r["_prio_n"] <= 2]
     rest = [r for r in rows if r["_prio_n"] > 2]
-    urgent_html = "".join(card(r) for r in urgent) or '<p class="empty">No P1 or P2 entries.</p>'
+    urgent_html = "".join(card(r, r["CVE"] in new_ids) for r in urgent) or '<p class="empty">No P1 or P2 entries.</p>'
     if rest:
         trs = "".join(
             f"<tr><td><span class=\"badge {PRIO[r['_prio_n']][1]}\">{e(PRIO[r['_prio_n']][0])}</span></td>"
-            f"<td class=\"num\"><a href=\"{e(r['Nuoroda'])}\">{e(r['CVE'])}</a></td><td>{e(r['Tiekėjas'])}</td>"
+            f"<td class=\"num\"><a href=\"{e(r['Nuoroda'])}\">{e(r['CVE'])}</a>"
+            f"{NEW_TAG if r['CVE'] in new_ids else ''}</td><td>{e(r['Tiekėjas'])}</td>"
             f"<td>{e(r['Produktas / komponentas'])}</td><td class=\"num\">{cvss_txt(r.get('CVSS'))}</td>"
             f"<td>{e(short_description(r))}</td></tr>" for r in rest)
         rest_html = ('<input id="q" type="search" placeholder="Filter: CVE, vendor, product…" aria-label="Filter the list">'
@@ -202,20 +208,21 @@ def page(rows, meta, since, until, archive_prefix, archive_names, home_link):
     else:
         rest_html = '<p class="empty">No P3 or P4 entries.</p>'
 
-    warn = f" · {meta['failed']} records could not be downloaded" if meta.get("failed") else ""
+    warn = f" · {failed} records could not be downloaded" if failed else ""
     latest = to_local(meta["cve_list_latest"]).strftime("%m-%d %H:%M") if meta.get("cve_list_latest") else "—"
-    arch = "".join(f'<li><a href="{archive_prefix}{e(n)}.html">{e(n[:10] + " " + n[11:13] + ":" + n[13:15])}</a></li>' for n in archive_names[:30])
+    arch = "".join(f'<li><a href="{archive_prefix}{e(n)}.html">{e(archive_label(n))}</a></li>' for n in archive_names[:30])
     home = f'<p class="sub"><a href="{home_link}">← Latest brief</a></p>' if home_link else ""
+    new_note = f" · {len(new_ids)} new in the last check (marked “New”)" if new_ids else ""
 
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CVE brief – {date}</title><style>{CSS}</style></head>
+<title>{e(heading)}</title><style>{CSS}</style></head>
 <body><main>
-{home}<h1>CVE brief – {date}</h1>
-<p class="sub">Period: {since:%m-%d %H:%M} – {until:%m-%d %H:%M} (Vilnius time)</p>
+{home}<h1>{e(heading)}</h1>
+<p class="sub">Period: {since:%Y-%m-%d %H:%M} – {until:%Y-%m-%d %H:%M} (Vilnius time) · Checked hourly{new_note}</p>
 <div class="banner {cls}" role="status"><span class="ico" aria-hidden="true">{ico}</span><div><b>{e(title)}</b><span>{e(sub)}</span></div></div>
 <div class="kpis">
-<div class="kpi"><span>New CVEs checked</span><strong>{meta.get('checked', 0)}</strong></div>
+<div class="kpi"><span>New CVEs checked</span><strong>{checked}</strong></div>
 <div class="kpi"><span>Watched vendors</span><strong>{len(rows)}</strong></div>
 <div class="kpi"><span>New in CISA KEV</span><strong>{len(kev_new)}</strong></div>
 </div>
@@ -231,21 +238,76 @@ def page(rows, meta, since, until, archive_prefix, archive_names, home_link):
 </main><script>{SCRIPT}</script></body></html>"""
 
 
-def issue_md(rows, meta, date, since, pages_url):
-    urgent = [r for r in rows if r["_prio_n"] <= 2]
-    counts = {p: sum(1 for r in rows if r["_prio_n"] == p) for p in PRIO}
-    kev_new = sum(1 for r in rows if r.get("CISA KEV įtraukta") and r["CISA KEV įtraukta"] >= since.strftime("%Y-%m-%d"))
-    lines = [f"Checked {meta.get('checked', 0)} new CVEs; {len(rows)} concern the watched vendors "
-             f"(P1: {counts[1]}, P2: {counts[2]}, P3: {counts[3]}, P4: {counts[4]}). "
-             f"New CISA KEV entries for these vendors: {kev_new}.", ""]
-    for r in urgent:
+def issue_md(alerts, when, pages_url):
+    n1 = sum(1 for r in alerts if r["_prio_n"] == 1)
+    n2 = sum(1 for r in alerts if r["_prio_n"] == 2)
+    lines = [f"New urgent or high priority vulnerabilities for the watched vendors (check at {when} Vilnius time):", ""]
+    for r in alerts:
         tags = f" `{'; '.join(tags_en(r))}`" if tags_en(r) else ""
         lines.append(f"- **{PRIO[r['_prio_n']][0]}** [{r['CVE']}]({r['Nuoroda']}) – {r['Tiekėjas']}, "
                      f"{r['Produktas / komponentas']}, CVSS {cvss_txt(r.get('CVSS'))}{tags}  \n"
                      f"  {short_description(r, 400)} **What to do:** {what_to_do(r)}")
     if pages_url:
         lines += ["", f"Full brief: {pages_url}"]
-    return f"CVE brief {date}: P1 {counts[1]}, P2 {counts[2]}", "\n".join(lines)
+    return f"CVE alert {when}: P1 {n1}, P2 {n2}", "\n".join(lines)
+
+
+def load_runs(data_dir, days):
+    runs = []
+    for d in days:
+        for p in sorted(glob.glob(os.path.join(data_dir, d + "*.json"))):
+            try:
+                doc = json.load(open(p, encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            runs.extend(doc["runs"] if "runs" in doc else [doc])
+    return runs
+
+
+def merge(runs):
+    by_cve = {}
+    for run in sorted(runs, key=lambda x: x["until"]):
+        for r in run["rows"]:
+            by_cve[r["CVE"]] = r
+    return sorted(by_cve.values(), key=lambda x: (x["_prio_n"], -(x["CVSS"] or 0), x["CVE"]))
+
+
+def summary(runs):
+    return (sum(r["meta"].get("checked", 0) for r in runs), sum(r["meta"].get("failed", 0) for r in runs),
+            min(to_local(r["since"]) for r in runs), max(to_local(r["until"]) for r in runs))
+
+
+def render_pages(docs, meta, until, days, rows=None, current_until=None):
+    """Writes archive/<day>.html for each of `days` and the rolling 24-hour index.html."""
+    data_dir = os.path.join(docs, "data")
+    arch_dir = os.path.join(docs, "archive")
+    os.makedirs(arch_dir, exist_ok=True)
+    existing = sorted({os.path.basename(p)[:-5] for p in glob.glob(os.path.join(arch_dir, "*.html"))} | set(days), reverse=True)
+
+    for day in days:
+        day_runs = load_runs(data_dir, [day])
+        if not day_runs:
+            continue
+        checked, failed, start, end = summary(day_runs)
+        with open(os.path.join(arch_dir, day + ".html"), "w", encoding="utf-8") as f:
+            f.write(page(merge(day_runs), meta, start, end, f"CVE brief – {day}", checked, failed, "", existing, "../", set()))
+
+    cutoff = until - timedelta(hours=24)
+    window_days = [(until - timedelta(days=1)).strftime("%Y-%m-%d"), until.strftime("%Y-%m-%d")]
+    recent = [r for r in load_runs(data_dir, window_days) if to_local(r["until"]) > cutoff]
+    checked, failed, start, end = summary(recent)
+    # "New" = first seen in this check, or its priority went up since an earlier check in the window.
+    new_ids = set()
+    if rows is not None:
+        earlier = {}
+        for run in recent:
+            if run["until"] != current_until:
+                for r in run["rows"]:
+                    earlier[r["CVE"]] = min(earlier.get(r["CVE"], 9), r["_prio_n"])
+        new_ids = {r["CVE"] for r in rows if r["_prio_n"] < earlier.get(r["CVE"], 9)}
+    with open(os.path.join(docs, "index.html"), "w", encoding="utf-8") as f:
+        f.write(page(merge(recent), meta, start, end, "CVE brief – last 24 hours", checked, failed,
+                     "archive/", existing, "", new_ids))
 
 
 def main():
@@ -256,35 +318,54 @@ def main():
     ap.add_argument("--until", required=True)
     ap.add_argument("--docs", required=True)
     ap.add_argument("--issue", required=True)
+    ap.add_argument("--seen", default="", help="JSON file of CVEs already announced in an issue")
     ap.add_argument("--pages-url", default="")
     a = ap.parse_args()
 
     rows = json.load(open(a.rows, encoding="utf-8"))
     meta = json.loads(open(a.meta, encoding="utf-8").read().strip().splitlines()[-1])
-    since, until = to_local(a.since), to_local(a.until)
-    date = until.strftime("%Y-%m-%d")
-    name = until.strftime("%Y-%m-%d_%H%M")
+    until = to_local(a.until)
+    day = until.strftime("%Y-%m-%d")
+    data_dir = os.path.join(a.docs, "data")
+    arch_dir = os.path.join(a.docs, "archive")
+    os.makedirs(data_dir, exist_ok=True)
+    os.makedirs(arch_dir, exist_ok=True)
 
-    os.makedirs(os.path.join(a.docs, "archive"), exist_ok=True)
-    os.makedirs(os.path.join(a.docs, "data"), exist_ok=True)
-    json.dump({"meta": meta, "since": a.since, "until": a.until, "rows": rows},
-              open(os.path.join(a.docs, "data", name + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # Append this run to the day's data file.
+    day_path = os.path.join(data_dir, day + ".json")
+    try:
+        doc = json.load(open(day_path, encoding="utf-8"))
+    except (OSError, ValueError):
+        doc = {"runs": []}
+    doc["runs"].append({"meta": meta, "since": a.since, "until": a.until, "rows": rows})
+    json.dump(doc, open(day_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    existing = sorted({os.path.basename(p)[:-5] for p in glob.glob(os.path.join(a.docs, "archive", "*.html"))} | {name}, reverse=True)
-    with open(os.path.join(a.docs, "archive", name + ".html"), "w", encoding="utf-8") as f:
-        f.write(page(rows, meta, since, until, "", existing, "../"))
-    with open(os.path.join(a.docs, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page(rows, meta, since, until, "archive/", existing, ""))
+    render_pages(a.docs, meta, until, [day], rows, a.until)
 
-    title, body = issue_md(rows, meta, date, since, a.pages_url)
+    # Issue only for P1/P2 not announced before (or raised to a higher priority since).
+    seen = {}
+    if a.seen:
+        try:
+            seen = json.load(open(a.seen, encoding="utf-8"))
+        except (OSError, ValueError):
+            seen = {}
+    alerts = [r for r in rows if r["_prio_n"] <= 2 and r["_prio_n"] < seen.get(r["CVE"], [9])[0]]
+    for r in alerts:
+        seen[r["CVE"]] = [r["_prio_n"], day]
+    if a.seen:
+        keep_from = (until - timedelta(days=90)).strftime("%Y-%m-%d")
+        seen = {k: v for k, v in seen.items() if v[1] >= keep_from}
+        os.makedirs(os.path.dirname(a.seen) or ".", exist_ok=True)
+        json.dump(seen, open(a.seen, "w", encoding="utf-8"), indent=0, sort_keys=True)
+
+    title, body = issue_md(alerts, until.strftime("%Y-%m-%d %H:%M"), a.pages_url)
     with open(a.issue, "w", encoding="utf-8") as f:
         f.write(body)
-    urgent = sum(1 for r in rows if r["_prio_n"] <= 2)
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as f:
-            f.write(f"urgent={urgent}\ntitle={title}\ndate={date}\n")
-    print(json.dumps({"date": date, "rows": len(rows), "urgent": urgent}))
+            f.write(f"urgent={len(alerts)}\ntitle={title}\ndate={until:%Y-%m-%d %H:%M}\n")
+    print(json.dumps({"date": day, "rows": len(rows), "alerts": len(alerts)}))
 
 
 if __name__ == "__main__":
