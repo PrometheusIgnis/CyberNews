@@ -1,0 +1,16 @@
+{
+ "runs": [
+  {
+   "meta": {
+    "checked": 210,
+    "failed": 0,
+    "watched_rows": 0,
+    "kev_catalog": "2026.12.22",
+    "cve_list_latest": "2026-12-22T23:05:57.834Z"
+   },
+   "since": "2026-12-22T17:59:21Z",
+   "until": "2026-12-22T23:11:51Z",
+   "rows": []
+  }
+ ]
+}
