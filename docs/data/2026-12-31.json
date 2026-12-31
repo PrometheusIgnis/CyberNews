@@ -217,6 +217,18 @@
      "_prio_n": 1
     }
    ]
+  },
+  {
+   "meta": {
+    "checked": 124,
+    "failed": 0,
+    "watched_rows": 0,
+    "kev_catalog": "2026.12.30",
+    "cve_list_latest": "2026-12-31T11:01:44.850Z"
+   },
+   "since": "2026-12-31T02:47:24Z",
+   "until": "2026-12-31T11:04:50Z",
+   "rows": []
   }
  ]
 }
